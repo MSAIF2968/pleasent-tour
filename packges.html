@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>documents</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css"> 
+    <style>
+        .package-card img {
+            height: 220px;
+            object-fit: cover;
+        }
+        .card-img-fixed {
+            height: 400px !important;       
+            object-fit: cover;   
+            width: 100%;
+}
+    </style>
+</head>
+
+<body>
+ <!-- navbar start     -->
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color:#0C4A6E;">
+  <div class="container">
+    <!-- Logo -->
+    <a class="navbar-brand text-light "  href="#">
+      <img src="images/logo-removebg-preview.png" alt="Pleasant Tour" height="50px"  >Pleasant Tour
+    </a>
+
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+      aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+    </button>
+
+    
+    <div class="collapse navbar-collapse" id="navbarContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+       
+        <li class="nav-item">
+          <a class="nav-link text-white"   href="index.html">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link text-white" href="about.html">About</a>
+        </li>
+        
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" href="" id="intlTours" role="button"
+            data-bs-toggle="dropdown" aria-expanded="false">
+             Tours
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="intlTours" style="background-color: #4c65af;">
+            <li><a class="dropdown-item text-dark" href="international tour.html">International Tours</a></li>
+            <li><a class="dropdown-item text-dark" href="northern areas tour.html">Northern Areas Tours</a></li>
+            <li><a class="dropdown-item text-dark" href="cultrual tour.html">Cultural Tours</a></li>
+          </ul>
+        </li>
+
+         <li class="nav-item">
+          <a class="nav-link text-white"   href="packges.html">Packges</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link text-white"   href="gallery.html">Gallery</a>
+        </li>
+      
+        <li class="nav-item">
+          <a class="nav-link text-white btn" href="contact.html" >contact us</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+   <!-- navbar end     -->
+    
+<!-- Tour Packages Hero Banner -->
+<section class="tour-hero position-relative text-center text-white">
+  <img src="https://i.pinimg.com/736x/c3/ff/dc/c3ffdc5d246fefb619bf64954ce310e0.jpg" class="img-fluid w-100" 
+       alt="Tour Packages" style="height: 85vh; object-fit: cover; filter: brightness(0.7);">
+
+  <!-- Text Overlay -->
+  <div class="hero-text position-absolute top-50 start-50 translate-middle">
+    <h1 class="display-4 fw-bold slide-up">Our Exciting Tour Packages</h1>
+    <p class="lead fade-in">Explore the best destinations with our curated tours</p>
+  </div>
+</section>
+
+
+
+<!-- INTERNATIONAL TOURS  -->
+<section id="international-tours" class="container my-5">
+    <h2 class="fw-bold text-center mb-4">International Tour Packages</h2>
+    <div class="row g-4">
+
+        <!-- Dubai -->
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <img src="https://i.pinimg.com/736x/34/30/2f/34302f2e61b9d573b22f666d84b4c5de.jpg" class="card-img-top card-img-fixed" alt="Dubai" style="height:220px; object-fit:cover;">
+                <div class="card-body">
+                    <h3>Dubai Tour</h3>
+                    <h6 class="text-primary">Duration: 5 Days</h6>
+                    <ul>
+                        <li>City Tour • Burj Khalifa</li>
+                        <li>Desert Safari</li>
+                        <li>Dhow Cruise Dinner</li>
+                        <li>4-Star Hotel Stay</li>
+                        <li>Breakfast Included</li>
+                    </ul>
+                    
+                    <a href="doc/Document.pdf" class="btn btn-primary">More details & price</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Turkey -->
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <img src="https://i.pinimg.com/1200x/ab/fa/53/abfa534e798f102fa0615c466a093bd9.jpg" class="card-img-top card-img-fixed" alt="Turkey" style="height:220px; object-fit:cover;">
+                <div class="card-body">
+                    <h3>Turkey Tour</h3>
+                    <h6 class="text-primary">Duration: 7 Days</h6>
+                    <ul>
+                        <li>Istanbul City Tour</li>
+                        <li>Antalya & Bursa</li>
+                        <li>Hotel Stay Included</li>
+                        <li>Daily Breakfast</li>
+                        <li>Local Guide Assistance</li>
+                    </ul>
+                  
+                     <a href="doc/Document.pdf" class="btn btn-primary">More details & price</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- NORTHERN AREAS  -->
+<section id="northern-areas" class="container my-5">
+    <h2 class="fw-bold text-center mb-4">Northern Areas Packages</h2>
+    <div class="row g-4">
+
+        <!-- Hunza & Skardu -->
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <img src="https://i.pinimg.com/1200x/87/a5/92/87a592c80358187d195ebfc6e0c9878d.jpg" class="card-img-top card-img-fixed" alt="Hunza & Skardu" style="height:220px; object-fit:cover;">
+                <div class="card-body">
+                    <h3>Hunza & Skardu</h3>
+                    <h6 class="text-primary">Duration: 5 Days</h6>
+                    <ul>
+                        <li>Karimabad Valley</li>
+                        <li>Attabad Lake</li>
+                        <li>Shangrila & Satpara Lake</li>
+                        <li>Hotel Stay & Breakfast</li>
+                    </ul>
+                   
+                     <a href="doc/Document.pdf" class="btn btn-primary">More details & price</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Naran & Kaghan -->
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <img src="https://i.pinimg.com/736x/b9/d9/98/b9d998f048f144057b17aabe9552d777.jpg" class="card-img-top card-img-fixed" alt="Naran & Kaghan" style="height:220px; object-fit:cover;">
+                <div class="card-body">
+                    <h3>Naran & Kaghan</h3>
+                    <h6 class="text-primary">Duration: 4 Days</h6>
+                    <ul>
+                        <li>Saiful Muluk Lake</li>
+                        <li>Shogran Hill</li>
+                        <li>Hotel Stay & Breakfast</li>
+                    </ul>
+                   
+                    <a href="doc/Document.pdf" class="btn btn-primary">More details & price</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Swat & Kalam -->
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <img src="https://i.pinimg.com/736x/4b/9a/b6/4b9ab6ac9eaf55b06a495fa29b1b7e1e.jpg" class="card-img-top card-img-fixed" alt="Swat & Kalam" style="height:220px; object-fit:cover;">
+                <div class="card-body">
+                    <h3>Swat & Kalam</h3>
+                    <h6 class="text-primary">Duration: 4 Days</h6>
+                    <ul>
+                        <li>Mingora & Malam Jabba</li>
+                        <li>Kalam Valley Sightseeing</li>
+                        <li>Hotel Stay & Breakfast</li>
+                    </ul>
+                   
+                     <a href="doc/Document.pdf" class="btn btn-primary">More details & price</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kashmir -->
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <img src="https://i.pinimg.com/736x/fa/99/a9/fa99a9fbdecaa6d170aff7ef4b7d2350.jpg" class="card-img-top card-img-fixed" alt="Kashmir" style="height:220px; object-fit:cover;">
+                <div class="card-body">
+                    <h3>Kashmir Tour</h3>
+                    <h6 class="text-primary">Duration: 5 Days</h6>
+                    <ul>
+                        <li>Sharda, Neelum Valley</li>
+                        <li>Ratti Gali Lake</li>
+                        <li>Hotel Stay & Breakfast</li>
+                    </ul>
+                   
+                   <a href="doc/Document.pdf" class="btn btn-primary">More details & price</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!--  CULTURAL TOURS -->
+<section id="cultural-tours" class="container my-5">
+    <h2 class="fw-bold text-center mb-4">Cultural Tours</h2>
+    <div class="row g-4">
+
+        <!-- Lahore -->
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <img src="https://i.pinimg.com/1200x/84/ef/06/84ef06c0b3ca596b7ba22cb09ab1e1f5.jpg" class="card-img-top card-img-fixed" alt="Lahore" style="height:220px; object-fit:cover;">
+                <div class="card-body">
+                    <h3>Lahore Cultural Tour</h3>
+                    <h6 class="text-primary">Duration: 3 Days</h6>
+                    <ul>
+                        <li>Badshahi Mosque</li>
+                        <li>Lahore Fort</li>
+                        <li>Shalimar Gardens</li>
+                        <li>Local Cuisine Experience</li>
+                    </ul>
+                   
+                     <a href="doc/Document.pdf" class="btn btn-primary">More details & price</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Islamabad -->
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <img src="https://i.pinimg.com/1200x/35/4c/d1/354cd1fc1634c714f33e7d142e3aebdc.jpg" class="card-img-top card-img-fixed" alt="Islamabad" style="height:220px; object-fit:cover;">
+                <div class="card-body">
+                    <h3>Islamabad Cultural Tour</h3>
+                    <h6 class="text-primary">Duration: 3 Days</h6>
+                    <ul>
+                        <li>Faisal Mosque</li>
+                        <li>Lok Virsa Museum</li>
+                        <li>Daman-e-Koh</li>
+                        <li>Local Restaurants Experience</li>
+                    </ul>
+                   
+                     <a href="doc/Document.pdf" class="btn btn-primary">More details & price</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Karachi Cultural Tour -->
+<div class="col-md-6">
+    <div class="card shadow-sm">
+        <img src="https://i.pinimg.com/736x/3e/08/e2/3e08e2a88a8c47be4a5a6d8938eed049.jpg" class="card-img-top card-img-fixed" alt="Karachi">
+        <div class="card-body">
+            <h3>Karachi Cultural Tour</h3>
+            <h6 class="text-primary">Duration: 3 Days</h6>
+
+            <p>
+                Cultural Tour ka perfect experience jisme Karachi ki heritage sites aur beaches shamil hain:
+            </p>
+
+            <ul>
+                <li>Quaid-e-Azam Mausoleum</li>
+                <li>Clifton Beach</li>
+                <li>Mohatta Palace</li>
+                <li>Dolmen Mall Visit</li>
+            </ul>
+
+             <a href="doc/Document.pdf" class="btn btn-primary">More details & price</a>
+        </div>
+    </div>
+</div>
+
+    </div>
+</section>
+
+<!-- Footer Start -->
+<footer class="text-white pt-5" style="background-color:#06324b;">
+  <div class="container">
+    <div class="row">
+
+      <!-- Logo & Description -->
+      <div class="col-lg-4 mb-4">
+        <a class="navbar-brand text-white d-flex align-items-center mb-2" href="#">
+          <img src="images/logo-removebg-preview.png" alt="Pleasant Tour" height="50px" class="me-2">
+          Pleasant Tour
+        </a>
+        <p>We offer unforgettable travel experiences across Pakistan and beyond. Explore, enjoy, and create memories with Pleasant Tours.</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-lg-4 mb-4">
+        <h5>Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+          <li><a href="about.html" class="text-white text-decoration-none">About</a></li>
+          <li><a href="packges.html" class="text-white text-decoration-none">Packages</a></li>
+          <li><a href="#tours" class="text-white text-decoration-none">Tours</a></li>
+          <li><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Get in Touch -->
+      <div class="col-lg-4 mb-4">
+        <h5>Get in Touch</h5>
+        <p><i class="bi bi-telephone-fill me-2"></i> +92 300 1234567</p>
+        <p><i class="bi bi-envelope-fill me-2"></i> info@pleasanttours.com</p>
+        <p><i class="bi bi-geo-alt-fill me-2"></i> Karachi, Pakistan</p>
+        <div class="mt-2">
+          <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="text-center py-3 border-top border-secondary">
+      &copy; 2025 Pleasant Tours. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+<!-- Footer End -->
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
